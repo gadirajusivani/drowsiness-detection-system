@@ -1,6 +1,23 @@
-git init                # Initialize local repo
-git add .               # Add all files
-git commit -m "First commit"  # Commit changes
-git branch -M main      # Set branch name to main
-git remote add origin https://github.com/USERNAME/REPO_NAME.git
-git push -u origin main
+2025-07-14 22:16:49 - Drowsiness detected (eyes closed)
+2025-07-14 22:16:51 - Alert stopped (eyes opened)
+2025-07-14 22:16:51 - Drowsiness detected (eyes closed)
+2025-07-14 22:16:54 - Alert stopped (eyes opened)
+2025-07-14 22:16:58 - Drowsiness detected (eyes closed)
+2025-07-14 22:17:00 - Alert stopped (eyes opened)
+2025-07-14 22:17:01 - Drowsiness detected (eyes closed)
+2025-07-14 22:17:04 - Alert stopped (eyes opened)
+2025-07-14 22:17:05 - Drowsiness detected (eyes closed)
+2025-07-14 22:17:07 - Alert stopped (eyes opened)
+2025-07-14 22:17:07 - Drowsiness detected (eyes closed)
+2025-07-14 22:23:45 - Drowsiness detected (eyes closed)
+2025-07-14 22:23:46 - Alert stopped (eyes opened)
+2025-07-14 22:23:47 - Drowsiness detected (eyes closed)
+2025-07-14 22:23:47 - Alert stopped (eyes opened)
+2025-07-14 22:23:50 - Drowsiness detected (eyes closed)
+2025-07-14 22:23:52 - Alert stopped (eyes opened)
+2025-07-14 22:23:53 - Drowsiness detected (eyes closed)
+2025-07-14 22:23:55 - Alert stopped (eyes opened)
+2025-07-14 22:23:56 - Drowsiness detected (eyes closed)
+2025-07-14 22:23:58 - Alert stopped (eyes opened)
+2025-07-14 22:24:00 - Drowsiness detected (eyes closed)
+2025-07-14 22:24:00 - Alert stopped on program exit
